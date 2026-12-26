@@ -1,0 +1,190 @@
+{
+  "verified_sha256": {
+    "hotpot_train": "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68",
+    "hotpot_val": "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6",
+    "musique_train": "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a",
+    "musique_dev": "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a",
+    "twowiki_dev": "c0d8b60b9026b728fb07ad74c5252a0f188f6942e8ba5c02df4dfa369502ea8d"
+  },
+  "pilot_excluded_ids": 100,
+  "pilot_excluded_questions": 100,
+  "musique_unans_paired_count": 250,
+  "twowiki_confirm_4hop_count": 150,
+  "source_sha256": {
+    "active_config": "707d88332e66625b81474ab35ccb3dd58272defe3e48a943af009ae7d72ae9ce",
+    "src/evidence.py": "ba1048ef286f210862da9d6be44849e6993f5c0cee7b34d7413defa35adc3418",
+    "src/pools.py": "3199b67dc2e3f9f40a4af19435a97d1203e62be21373f9b2032a2cee9749b583",
+    "src/metrics.py": "3a464a50fc488a81744ad094df839ca3a7a0bf04714855f08b3a16b492b27a3d",
+    "src/modeling.py": "40b8c73d6530e19470f76d1527064eeb90271cc4f2e78822525f9231caecf543",
+    "src/recovery.py": "812f6a46aff3bd32422700246ff6cd3878179665950f87686f431c800cff36bd",
+    "src/exp_v3_core.py": "9648266b50fe9f5953fcdc9615592d5f8b10bcefbbbcaa558829418f50cd1603",
+    "scripts/run_exp_v3.py": "8bd7e6da9eeda5a2003095df56007f7a57eab98ddce9abe7f552f7b12165c824"
+  },
+  "splits": {
+    "train_hotpot": {
+      "count": 1000,
+      "hops": {
+        "2": 1000
+      },
+      "kinds": {
+        "bridge": 810,
+        "comparison": 190
+      },
+      "answerable": 1000,
+      "unanswerable": 0,
+      "doc_counts": {
+        "5": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 995
+      }
+    },
+    "train_musique": {
+      "count": 1000,
+      "hops": {
+        "2": 630,
+        "3": 220,
+        "4": 150
+      },
+      "kinds": {
+        "2hop": 630,
+        "3hop": 220,
+        "4hop": 150
+      },
+      "answerable": 1000,
+      "unanswerable": 0,
+      "doc_counts": {
+        "19": 1,
+        "20": 999
+      }
+    },
+    "dev_hotpot": {
+      "count": 300,
+      "hops": {
+        "2": 300
+      },
+      "kinds": {
+        "bridge": 243,
+        "comparison": 57
+      },
+      "answerable": 300,
+      "unanswerable": 0,
+      "doc_counts": {
+        "5": 1,
+        "7": 2,
+        "10": 297
+      }
+    },
+    "dev_musique": {
+      "count": 300,
+      "hops": {
+        "2": 189,
+        "3": 66,
+        "4": 45
+      },
+      "kinds": {
+        "2hop": 189,
+        "3hop": 66,
+        "4hop": 45
+      },
+      "answerable": 300,
+      "unanswerable": 0,
+      "doc_counts": {
+        "20": 300
+      }
+    },
+    "eval_hotpot": {
+      "count": 500,
+      "hops": {
+        "2": 500
+      },
+      "kinds": {
+        "bridge": 401,
+        "comparison": 99
+      },
+      "answerable": 500,
+      "unanswerable": 0,
+      "doc_counts": {
+        "5": 1,
+        "10": 499
+      }
+    },
+    "eval_musique_ans": {
+      "count": 500,
+      "hops": {
+        "2": 259,
+        "3": 157,
+        "4": 84
+      },
+      "kinds": {
+        "2hop": 259,
+        "3hop": 157,
+        "4hop": 84
+      },
+      "answerable": 500,
+      "unanswerable": 0,
+      "doc_counts": {
+        "18": 1,
+        "19": 1,
+        "20": 498
+      }
+    },
+    "eval_musique_unans": {
+      "count": 250,
+      "hops": {
+        "2": 130,
+        "3": 78,
+        "4": 42
+      },
+      "kinds": {
+        "2hop": 130,
+        "3hop": 78,
+        "4hop": 42
+      },
+      "answerable": 0,
+      "unanswerable": 250,
+      "doc_counts": {
+        "16": 1,
+        "19": 2,
+        "20": 247
+      }
+    },
+    "eval_twowiki": {
+      "count": 500,
+      "hops": {
+        "2": 390,
+        "4": 110
+      },
+      "kinds": {
+        "bridge_comparison": 110,
+        "comparison": 114,
+        "compositional": 212,
+        "inference": 64
+      },
+      "answerable": 500,
+      "unanswerable": 0,
+      "doc_counts": {
+        "10": 500
+      }
+    },
+    "eval_twowiki_confirm": {
+      "count": 500,
+      "hops": {
+        "2": 350,
+        "4": 150
+      },
+      "kinds": {
+        "bridge_comparison": 150,
+        "comparison": 114,
+        "compositional": 171,
+        "inference": 65
+      },
+      "answerable": 500,
+      "unanswerable": 0,
+      "doc_counts": {
+        "10": 500
+      }
+    }
+  }
+}

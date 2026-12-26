@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Datasets, runs, and model weights
+data/
+datasets/
+runs/
+models/
+checkpoints/
+logs/
+*.parquet
+*.jsonl
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.gguf
+*.pkl
+
+# Environment & IDE
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

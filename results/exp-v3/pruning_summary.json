@@ -1,0 +1,118 @@
+{
+  "top_5": {
+    "eval_hotpot": {
+      "gold_chain_retained_rate": 0.968,
+      "avg_pruned_pool_size": 5.0,
+      "suff_stop": {
+        "para_f1": 0.9162380952380953,
+        "full_chain_recall": 0.912,
+        "avg_total_calls_incl_coarse": 19.63
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.9153333333333332,
+        "full_chain_recall": 0.92,
+        "avg_total_calls_incl_coarse": 22.416
+      }
+    },
+    "eval_musique_ans": {
+      "gold_chain_retained_rate": 0.692,
+      "avg_pruned_pool_size": 5.0,
+      "suff_stop": {
+        "para_f1": 0.7372666666666666,
+        "full_chain_recall": 0.544,
+        "avg_total_calls_incl_coarse": 31.916
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.7539714285714285,
+        "full_chain_recall": 0.574,
+        "avg_total_calls_incl_coarse": 33.716
+      }
+    },
+    "eval_twowiki": {
+      "gold_chain_retained_rate": 0.712,
+      "avg_pruned_pool_size": 5.0,
+      "suff_stop": {
+        "para_f1": 0.8192936507936508,
+        "full_chain_recall": 0.58,
+        "avg_total_calls_incl_coarse": 20.272
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.8431809523809523,
+        "full_chain_recall": 0.654,
+        "avg_total_calls_incl_coarse": 22.904
+      }
+    },
+    "eval_twowiki_confirm": {
+      "gold_chain_retained_rate": 0.694,
+      "avg_pruned_pool_size": 5.0,
+      "suff_stop": {
+        "para_f1": 0.8161507936507937,
+        "full_chain_recall": 0.52,
+        "avg_total_calls_incl_coarse": 20.43
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.8495301587301587,
+        "full_chain_recall": 0.63,
+        "avg_total_calls_incl_coarse": 23.062
+      }
+    }
+  },
+  "top_8": {
+    "eval_hotpot": {
+      "gold_chain_retained_rate": 0.996,
+      "avg_pruned_pool_size": 7.994,
+      "suff_stop": {
+        "para_f1": 0.9191809523809524,
+        "full_chain_recall": 0.914,
+        "avg_total_calls_incl_coarse": 26.326
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.9188666666666667,
+        "full_chain_recall": 0.926,
+        "avg_total_calls_incl_coarse": 32.108
+      }
+    },
+    "eval_musique_ans": {
+      "gold_chain_retained_rate": 0.844,
+      "avg_pruned_pool_size": 8.0,
+      "suff_stop": {
+        "para_f1": 0.7532619047619047,
+        "full_chain_recall": 0.568,
+        "avg_total_calls_incl_coarse": 41.252
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.7662634920634921,
+        "full_chain_recall": 0.614,
+        "avg_total_calls_incl_coarse": 45.814
+      }
+    },
+    "eval_twowiki": {
+      "gold_chain_retained_rate": 0.922,
+      "avg_pruned_pool_size": 8.0,
+      "suff_stop": {
+        "para_f1": 0.8809555555555555,
+        "full_chain_recall": 0.678,
+        "avg_total_calls_incl_coarse": 27.02
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.904547619047619,
+        "full_chain_recall": 0.788,
+        "avg_total_calls_incl_coarse": 33.304
+      }
+    },
+    "eval_twowiki_confirm": {
+      "gold_chain_retained_rate": 0.938,
+      "avg_pruned_pool_size": 8.0,
+      "suff_stop": {
+        "para_f1": 0.8749952380952382,
+        "full_chain_recall": 0.612,
+        "avg_total_calls_incl_coarse": 27.238
+      },
+      "joint_conflict_stop": {
+        "para_f1": 0.9143761904761905,
+        "full_chain_recall": 0.782,
+        "avg_total_calls_incl_coarse": 33.768
+      }
+    }
+  }
+}

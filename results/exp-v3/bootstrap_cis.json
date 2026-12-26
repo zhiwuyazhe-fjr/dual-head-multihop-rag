@@ -1,0 +1,746 @@
+{
+  "eval_hotpot": {
+    "cond_dual_adp_vs_ft_indep_k2": {
+      "seed_avg_ci": {
+        "diff_mean": 0.02274920634920635,
+        "ci_low": 0.008319206349206349,
+        "ci_high": 0.037455793650793635,
+        "p_value": 0.0029985007496251873,
+        "tail_count": 2,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.022476190476190483,
+          "ci_low": 0.004368571428571434,
+          "ci_high": 0.040905000000000004,
+          "p_value": 0.013993003498250875,
+          "tail_count": 13,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.022057142857142865,
+          "ci_low": 0.0049778571428571484,
+          "ci_high": 0.03933357142857143,
+          "p_value": 0.014992503748125937,
+          "tail_count": 14,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.023714285714285716,
+          "ci_low": 0.005990238095238102,
+          "ci_high": 0.04128595238095239,
+          "p_value": 0.005997001499250375,
+          "tail_count": 5,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "cond_dual_adp_vs_gain_only_adp": {
+      "seed_avg_ci": {
+        "diff_mean": 0.011965079365079366,
+        "ci_low": 0.0014027777777777803,
+        "ci_high": 0.022601904761904747,
+        "p_value": 0.03698150924537731,
+        "tail_count": 36,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.007714285714285717,
+          "ci_low": -0.006934523809523807,
+          "ci_high": 0.02261166666666666,
+          "p_value": 0.31384307846076964,
+          "tail_count": 313,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.017095238095238094,
+          "ci_low": 0.003894047619047622,
+          "ci_high": 0.030800952380952377,
+          "p_value": 0.01999000499750125,
+          "tail_count": 19,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.011085714285714284,
+          "ci_low": -0.001791190476190475,
+          "ci_high": 0.023476904761904758,
+          "p_value": 0.08995502248875563,
+          "tail_count": 89,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "joint_conflict_vs_suff_stop": {
+      "seed_avg_ci": {
+        "diff_mean": -0.001292063492063488,
+        "ci_low": -0.0064553174603174494,
+        "ci_high": 0.003692142857142857,
+        "p_value": 0.607696151924038,
+        "tail_count": 607,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": -0.001809523809523808,
+          "ci_low": -0.008600238095238091,
+          "ci_high": 0.004743095238095238,
+          "p_value": 0.5757121439280359,
+          "tail_count": 575,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": -0.002952380952380951,
+          "ci_low": -0.008981190476190474,
+          "ci_high": 0.0033052380952380933,
+          "p_value": 0.35582208895552225,
+          "tail_count": 355,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.0008857142857142884,
+          "ci_low": -0.007581428571428568,
+          "ci_high": 0.009333809523809524,
+          "p_value": 0.8395802098950524,
+          "tail_count": 839,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 1,
+      "n_seeds": 3
+    },
+    "errpref_perm_vs_cond_dual": {
+      "seed_avg_ci": {
+        "diff_mean": 0.011212698412698415,
+        "ci_low": 0.002911111111111117,
+        "ci_high": 0.01861063492063492,
+        "p_value": 0.013993003498250875,
+        "tail_count": 13,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.014819047619047619,
+          "ci_low": 0.001942380952380953,
+          "ci_high": 0.02723238095238093,
+          "p_value": 0.021989005497251374,
+          "tail_count": 21,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.002780952380952381,
+          "ci_low": -0.00851595238095238,
+          "ci_high": 0.014546190476190457,
+          "p_value": 0.624687656171914,
+          "tail_count": 624,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.016038095238095237,
+          "ci_low": 0.004989047619047618,
+          "ci_high": 0.02678238095238094,
+          "p_value": 0.00399800099950025,
+          "tail_count": 3,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    }
+  },
+  "eval_musique_ans": {
+    "cond_dual_adp_vs_ft_indep_k2": {
+      "seed_avg_ci": {
+        "diff_mean": 0.08557830687830686,
+        "ci_low": 0.06533966931216931,
+        "ci_high": 0.10562470899470894,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.07560952380952381,
+          "ci_low": 0.050260079365079355,
+          "ci_high": 0.10024932539682539,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.10696507936507937,
+          "ci_low": 0.08313896825396826,
+          "ci_high": 0.13065773809523804,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.07416031746031745,
+          "ci_low": 0.05087166666666667,
+          "ci_high": 0.09691690476190473,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "cond_dual_adp_vs_gain_only_adp": {
+      "seed_avg_ci": {
+        "diff_mean": 0.012204232804232813,
+        "ci_low": -0.0012389021164021076,
+        "ci_high": 0.02551456349206349,
+        "p_value": 0.06996501749125437,
+        "tail_count": 69,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.0060571428571428625,
+          "ci_low": -0.012875595238095228,
+          "ci_high": 0.024680833333333322,
+          "p_value": 0.5297351324337831,
+          "tail_count": 529,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.027682539682539687,
+          "ci_low": 0.011131309523809528,
+          "ci_high": 0.045342222222222194,
+          "p_value": 0.001999000499750125,
+          "tail_count": 1,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.0028730158730158753,
+          "ci_low": -0.015152539682539677,
+          "ci_high": 0.02060880952380952,
+          "p_value": 0.7526236881559221,
+          "tail_count": 752,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "joint_conflict_vs_suff_stop": {
+      "seed_avg_ci": {
+        "diff_mean": 0.012146031746031741,
+        "ci_low": 0.005830674603174592,
+        "ci_high": 0.018761534391534385,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.015377777777777778,
+          "ci_low": 0.006664880952380952,
+          "ci_high": 0.024238849206349205,
+          "p_value": 0.0029985007496251873,
+          "tail_count": 2,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.0054412698412698406,
+          "ci_low": -0.002664126984126984,
+          "ci_high": 0.013807420634920629,
+          "p_value": 0.2178910544727636,
+          "tail_count": 217,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.015619047619047621,
+          "ci_low": 0.004409007936507938,
+          "ci_high": 0.026775595238095237,
+          "p_value": 0.009995002498750625,
+          "tail_count": 9,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "errpref_perm_vs_cond_dual": {
+      "seed_avg_ci": {
+        "diff_mean": 0.012550264550264551,
+        "ci_low": 0.0026173677248677247,
+        "ci_high": 0.022944100529100526,
+        "p_value": 0.012993503248375811,
+        "tail_count": 12,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.014728571428571428,
+          "ci_low": -0.0014414285714285718,
+          "ci_high": 0.031383452380952366,
+          "p_value": 0.07596201899050475,
+          "tail_count": 75,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.0017492063492063484,
+          "ci_low": -0.013615158730158729,
+          "ci_high": 0.01811123015873016,
+          "p_value": 0.8585707146426786,
+          "tail_count": 858,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.021173015873015878,
+          "ci_low": 0.003711825396825399,
+          "ci_high": 0.03851777777777774,
+          "p_value": 0.01699150424787606,
+          "tail_count": 16,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    }
+  },
+  "eval_twowiki": {
+    "cond_dual_adp_vs_ft_indep_k2": {
+      "seed_avg_ci": {
+        "diff_mean": 0.17059100529100527,
+        "ci_low": 0.1525827777777778,
+        "ci_high": 0.18908349206349206,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.173384126984127,
+          "ci_low": 0.1527031746031746,
+          "ci_high": 0.19497357142857144,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.1833984126984127,
+          "ci_low": 0.16080075396825397,
+          "ci_high": 0.20484333333333332,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.1549904761904762,
+          "ci_low": 0.1347792857142857,
+          "ci_high": 0.17694619047619048,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "cond_dual_adp_vs_gain_only_adp": {
+      "seed_avg_ci": {
+        "diff_mean": -0.011294708994708996,
+        "ci_low": -0.022597169312169322,
+        "ci_high": -8.342592592593158e-05,
+        "p_value": 0.04997501249375312,
+        "tail_count": 49,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": -0.017547619047619048,
+          "ci_low": -0.032422063492063495,
+          "ci_high": -0.002837103174603199,
+          "p_value": 0.01899050474762619,
+          "tail_count": 18,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.0023158730158730164,
+          "ci_low": -0.014634126984126986,
+          "ci_high": 0.01822876984126983,
+          "p_value": 0.8035982008995503,
+          "tail_count": 803,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": -0.018652380952380955,
+          "ci_low": -0.03354313492063494,
+          "ci_high": -0.004447817460317471,
+          "p_value": 0.014992503748125937,
+          "tail_count": 14,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 1,
+      "n_seeds": 3
+    },
+    "joint_conflict_vs_suff_stop": {
+      "seed_avg_ci": {
+        "diff_mean": 0.03147460317460318,
+        "ci_low": 0.023993690476190488,
+        "ci_high": 0.03907613756613757,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.02486507936507937,
+          "ci_low": 0.016720039682539687,
+          "ci_high": 0.033017619047619046,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.03201111111111112,
+          "ci_low": 0.022942460317460327,
+          "ci_high": 0.04101321428571429,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.03754761904761905,
+          "ci_low": 0.02784940476190477,
+          "ci_high": 0.04803690476190477,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "errpref_perm_vs_cond_dual": {
+      "seed_avg_ci": {
+        "diff_mean": -0.003217989417989419,
+        "ci_low": -0.012116190476190478,
+        "ci_high": 0.00608947089947089,
+        "p_value": 0.4877561219390305,
+        "tail_count": 487,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": -0.006060317460317457,
+          "ci_low": -0.0179945238095238,
+          "ci_high": 0.006095952380952381,
+          "p_value": 0.33483258370814595,
+          "tail_count": 334,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": -0.015826984126984123,
+          "ci_low": -0.03020710317460317,
+          "ci_high": -0.0017549603174603276,
+          "p_value": 0.0239880059970015,
+          "tail_count": 23,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.01223333333333333,
+          "ci_low": -0.001981428571428573,
+          "ci_high": 0.026390952380952376,
+          "p_value": 0.09095452273863068,
+          "tail_count": 90,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 1,
+      "n_seeds": 3
+    }
+  },
+  "eval_twowiki_confirm": {
+    "cond_dual_adp_vs_ft_indep_k2": {
+      "seed_avg_ci": {
+        "diff_mean": 0.16396031746031747,
+        "ci_low": 0.14554353174603174,
+        "ci_high": 0.18125888888888889,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.16285238095238094,
+          "ci_low": 0.14126119047619046,
+          "ci_high": 0.18351738095238096,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.17076666666666668,
+          "ci_low": 0.15204666666666666,
+          "ci_high": 0.1920160714285714,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.15826190476190477,
+          "ci_low": 0.1370907142857143,
+          "ci_high": 0.1792286904761905,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "cond_dual_adp_vs_gain_only_adp": {
+      "seed_avg_ci": {
+        "diff_mean": -0.023844444444444456,
+        "ci_low": -0.035529166666666674,
+        "ci_high": -0.011997248677248686,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": -0.03177777777777779,
+          "ci_low": -0.04587944444444445,
+          "ci_high": -0.01620083333333334,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": -0.0036476190476190514,
+          "ci_low": -0.018649761904761905,
+          "ci_high": 0.011733690476190448,
+          "p_value": 0.6226886556721639,
+          "tail_count": 622,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": -0.03610793650793651,
+          "ci_low": -0.05103753968253969,
+          "ci_high": -0.02124722222222224,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 0,
+      "n_seeds": 3
+    },
+    "joint_conflict_vs_suff_stop": {
+      "seed_avg_ci": {
+        "diff_mean": 0.04608730158730159,
+        "ci_low": 0.038683584656084666,
+        "ci_high": 0.05405304232804233,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": 0.04067301587301588,
+          "ci_low": 0.03236484126984128,
+          "ci_high": 0.04923996031746031,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.045152380952380965,
+          "ci_low": 0.03544623015873016,
+          "ci_high": 0.05428702380952381,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.05243650793650795,
+          "ci_low": 0.04286809523809525,
+          "ci_high": 0.06296031746031747,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 3,
+      "n_seeds": 3
+    },
+    "errpref_perm_vs_cond_dual": {
+      "seed_avg_ci": {
+        "diff_mean": -0.01669047619047619,
+        "ci_low": -0.025491230158730158,
+        "ci_high": -0.007767182539682552,
+        "p_value": 0.0009995002498750624,
+        "tail_count": 0,
+        "n_items": 500,
+        "n_clusters": 500,
+        "n_resamples": 2000
+      },
+      "per_seed_cis": [
+        {
+          "diff_mean": -0.01688095238095238,
+          "ci_low": -0.03054011904761905,
+          "ci_high": -0.003361309523809524,
+          "p_value": 0.013993003498250875,
+          "tail_count": 13,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": -0.03486190476190476,
+          "ci_low": -0.04734535714285715,
+          "ci_high": -0.023118333333333338,
+          "p_value": 0.0009995002498750624,
+          "tail_count": 0,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        },
+        {
+          "diff_mean": 0.0016714285714285685,
+          "ci_low": -0.012485952380952382,
+          "ci_high": 0.016166785714285713,
+          "p_value": 0.8665667166416792,
+          "tail_count": 866,
+          "n_items": 500,
+          "n_clusters": 500,
+          "n_resamples": 2000
+        }
+      ],
+      "seeds_positive": 1,
+      "n_seeds": 3
+    }
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "eval_hotpot": {
+    "never_retrieve": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.456,
+        "reader_em_rate": 0.486
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.912,
+        "reader_em_rate": 0.564
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": 0.0,
+        "selected_removed_gold_rate": 0.0,
+        "full_chain_complete_rate": 0.0,
+        "reader_em_rate": 0.408
+      }
+    },
+    "always_retrieve": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 1.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.852,
+        "reader_em_rate": 0.556
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 1.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.9,
+        "reader_em_rate": 0.564
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 1.0,
+        "bm25_hit_rate": 0.876,
+        "selected_removed_gold_rate": 0.844,
+        "full_chain_complete_rate": 0.804,
+        "reader_em_rate": 0.548
+      }
+    },
+    "random_matched_mix": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.312,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.582,
+        "reader_em_rate": 0.506
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.292,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.908,
+        "reader_em_rate": 0.564
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.332,
+        "bm25_hit_rate": 0.292,
+        "selected_removed_gold_rate": 0.272,
+        "full_chain_complete_rate": 0.256,
+        "reader_em_rate": 0.448
+      }
+    },
+    "random_matched_ans": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.312,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.582,
+        "reader_em_rate": 0.508
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.316,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.912,
+        "reader_em_rate": 0.564
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.308,
+        "bm25_hit_rate": 0.28,
+        "selected_removed_gold_rate": 0.272,
+        "full_chain_complete_rate": 0.252,
+        "reader_em_rate": 0.452
+      }
+    },
+    "gain_triggered": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.006,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.438,
+        "reader_em_rate": 0.492
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.008,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.872,
+        "reader_em_rate": 0.532
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.004,
+        "bm25_hit_rate": 0.004,
+        "selected_removed_gold_rate": 0.004,
+        "full_chain_complete_rate": 0.004,
+        "reader_em_rate": 0.452
+      }
+    },
+    "sufficiency_triggered": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.312,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.714,
+        "reader_em_rate": 0.534
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.024,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.912,
+        "reader_em_rate": 0.564
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.6,
+        "bm25_hit_rate": 0.548,
+        "selected_removed_gold_rate": 0.544,
+        "full_chain_complete_rate": 0.516,
+        "reader_em_rate": 0.504
+      }
+    },
+    "joint_conflict_triggered": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.284,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.698,
+        "reader_em_rate": 0.534
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.012,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.916,
+        "reader_em_rate": 0.56
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.556,
+        "bm25_hit_rate": 0.508,
+        "selected_removed_gold_rate": 0.504,
+        "full_chain_complete_rate": 0.48,
+        "reader_em_rate": 0.508
+      }
+    },
+    "oracle_retrieval": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.312,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.74,
+        "reader_em_rate": 0.548
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.024,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.912,
+        "reader_em_rate": 0.564
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.6,
+        "bm25_hit_rate": 0.6,
+        "selected_removed_gold_rate": 0.596,
+        "full_chain_complete_rate": 0.568,
+        "reader_em_rate": 0.532
+      }
+    }
+  },
+  "eval_musique_ans": {
+    "never_retrieve": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.288,
+        "reader_em_rate": 0.314
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.576,
+        "reader_em_rate": 0.416
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": 0.0,
+        "selected_removed_gold_rate": 0.0,
+        "full_chain_complete_rate": 0.0,
+        "reader_em_rate": 0.212
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    },
+    "always_retrieve": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 1.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.372,
+        "reader_em_rate": 0.32
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 1.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.488,
+        "reader_em_rate": 0.38
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 1.0,
+        "bm25_hit_rate": 0.564,
+        "selected_removed_gold_rate": 0.472,
+        "full_chain_complete_rate": 0.256,
+        "reader_em_rate": 0.26
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 1.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    },
+    "random_matched_mix": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.454,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.322,
+        "reader_em_rate": 0.314
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.432,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.528,
+        "reader_em_rate": 0.392
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.476,
+        "bm25_hit_rate": 0.248,
+        "selected_removed_gold_rate": 0.216,
+        "full_chain_complete_rate": 0.116,
+        "reader_em_rate": 0.236
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 0.424,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    },
+    "random_matched_ans": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.326,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.318,
+        "reader_em_rate": 0.32
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.328,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.548,
+        "reader_em_rate": 0.408
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.324,
+        "bm25_hit_rate": 0.2,
+        "selected_removed_gold_rate": 0.164,
+        "full_chain_complete_rate": 0.088,
+        "reader_em_rate": 0.232
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 0.0,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    },
+    "gain_triggered": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.062,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.284,
+        "reader_em_rate": 0.282
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.072,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.56,
+        "reader_em_rate": 0.368
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.052,
+        "bm25_hit_rate": 0.028,
+        "selected_removed_gold_rate": 0.016,
+        "full_chain_complete_rate": 0.008,
+        "reader_em_rate": 0.196
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 0.028,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    },
+    "sufficiency_triggered": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.326,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.364,
+        "reader_em_rate": 0.32
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.128,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.556,
+        "reader_em_rate": 0.408
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.524,
+        "bm25_hit_rate": 0.352,
+        "selected_removed_gold_rate": 0.34,
+        "full_chain_complete_rate": 0.172,
+        "reader_em_rate": 0.232
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 0.68,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    },
+    "joint_conflict_triggered": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.266,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.412,
+        "reader_em_rate": 0.324
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.072,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.644,
+        "reader_em_rate": 0.416
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.46,
+        "bm25_hit_rate": 0.324,
+        "selected_removed_gold_rate": 0.312,
+        "full_chain_complete_rate": 0.18,
+        "reader_em_rate": 0.232
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 0.588,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    },
+    "oracle_retrieval": {
+      "answerable_all": {
+        "n": 500,
+        "triggered_rate": 0.326,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.448,
+        "reader_em_rate": 0.342
+      },
+      "initially_complete": {
+        "n": 250,
+        "triggered_rate": 0.128,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": 0.576,
+        "reader_em_rate": 0.416
+      },
+      "recoverable_missing": {
+        "n": 250,
+        "triggered_rate": 0.524,
+        "bm25_hit_rate": 0.524,
+        "selected_removed_gold_rate": 0.504,
+        "full_chain_complete_rate": 0.32,
+        "reader_em_rate": 0.268
+      },
+      "unrecoverable": {
+        "n": 250,
+        "triggered_rate": 0.68,
+        "bm25_hit_rate": null,
+        "selected_removed_gold_rate": null,
+        "full_chain_complete_rate": null,
+        "reader_em_rate": null
+      }
+    }
+  }
+}

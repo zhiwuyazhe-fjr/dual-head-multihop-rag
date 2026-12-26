@@ -1,0 +1,89 @@
+# exp-v3 full top-venue mechanistic package configuration (RTX 4090 24 GB)
+# All real data processing, training, and inference run exclusively on the remote GPU host.
+
+[models]
+primary = "Alibaba-NLP/gte-reranker-modernbert-base"
+primary_revision = "f7481e6055501a30fb19d090657df9ec1f79ab2c"
+control = "answerdotai/ModernBERT-base"
+control_revision = "8949b909ec900327062f0ebf497f51aef5e6f0c8"
+control_local_path = "/root/nlp-rag/models/modernbert-base"
+control_weights_sha256 = "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9"
+reader = "Qwen/Qwen2.5-7B-Instruct"
+reader_local_path = "/model/ModelScope/Qwen/Qwen2.5-7B-Instruct"
+reader2 = "LLM-Research/Meta-Llama-3.1-8B-Instruct"
+reader2_local_path = "/model/ModelScope/LLM-Research/Meta-Llama-3.1-8B-Instruct"
+reader2_fallback = "Qwen/Qwen3-8B"
+reader2_fallback_local_path = "/model/ModelScope/Qwen/Qwen3-8B"
+
+[data]
+hotpot_train = "/root/nlp-rag/datasets/hptrain.parquet"
+hotpot_train_sha256 = "76d3bb3048a7cc73c1958107c0c5872a00d7e7d00c105b81e92f6769e7822e68"
+hotpot_val = "/root/nlp-rag/datasets/hpval.parquet"
+hotpot_val_sha256 = "c20b638ca82b21d04fe12e14ff417ad05153d4d215a65de54497fca4e972f7c6"
+musique_train = "/root/nlp-rag/datasets/musique_train.jsonl"
+musique_train_sha256 = "83a75b1e11e4e9bb8f8308e72ac40ca617ae4431b3a0d955b61cab259248490a"
+musique_dev = "/root/nlp-rag/datasets/musique_dev.jsonl"
+musique_dev_sha256 = "8cab31d56a3a1c4ef491b205a8dab3f1ac9c66e472098c6cf1de4e20294f7a4a"
+twowiki_dev = "/root/nlp-rag/datasets/two.parquet"
+twowiki_dev_sha256 = "c0d8b60b9026b728fb07ad74c5252a0f188f6942e8ba5c02df4dfa369502ea8d"
+pilot_manifest = "/root/nlp-rag/runs/smoke-002/manifest.json"
+
+[splits]
+seed = 42
+confirm_seed = 4203
+train_hotpot = 1000
+train_musique = 1000
+min_musique_4hop_train = 150
+dev_hotpot = 300
+dev_musique = 300
+min_musique_4hop_dev = 45
+eval_hotpot = 500
+eval_musique_ans = 500
+min_musique_4hop_eval = 75
+eval_musique_unans = 250
+eval_twowiki = 500
+eval_twowiki_confirm = 500
+min_twowiki_4hop_confirm = 150
+
+[training]
+max_length = 1024
+max_passages = 5
+batch_size = 16
+epochs = 2
+lr = 0.00002
+weight_decay = 0.01
+warmup_ratio = 0.1
+grad_clip = 1.0
+loss_weights = [1.0, 1.0]
+perm_consistency_lambda = 1.0
+oof_folds = 2
+oof_epochs = 1
+seeds = [42, 1024, 2026]
+overfit_questions = 16
+overfit_epochs = 25
+overfit_lr = 0.00005
+
+[eval]
+thresholds = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+fine_thresholds = [0.15, 0.25, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85]
+joint_gain_thresholds = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+fixed_depths = [1, 2, 3, 4, 5]
+max_premature_stop_target = 0.15
+bootstrap_resamples = 2000
+bootstrap_seed = 42
+inference_batch_size = 128
+recovery_missing_frac = 0.5
+recovery_top_k = 5
+recovery_random_seeds = [11, 22, 33, 44, 55]
+selfcheck_per_split = 150
+selfcheck_unans = 100
+pruning_top_m = [5, 8]
+intervention_hp = 100
+intervention_mq_34hop = 150
+
+[reader]
+max_new_tokens = 32
+do_sample = false
+batch_size = 16
+max_context_tokens = 1536
+system_prompt = "You are a concise multi-hop question answering assistant. Output only the short direct answer (entity name, date, yes/no, or brief phrase) with no explanation."
