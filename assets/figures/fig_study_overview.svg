@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 945" width="1600" height="945">
+
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .ink { fill: #19354A; }
+    .wtxt { fill: #FFFFFF; }
+    .serif { font-family: 'Georgia', 'Times New Roman', serif; }
+    .mono { font-family: 'Consolas', 'DejaVu Sans Mono', monospace; }
+    .title { font-size: 27px; font-weight: 700; }
+    .sec { font-size: 24px; font-weight: 700; }
+    .body { font-size: 20px; font-weight: 500; }
+    .sub { font-size: 18px; font-weight: 500; fill: #4B6175; }
+    .small { font-size: 16.5px; font-weight: 500; fill: #4B6175; }
+    .badge { font-size: 18px; font-weight: 700; }
+    .tag { font-size: 16px; font-weight: 700; }
+  </style>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#19354A"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#147D73"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#C2612B"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B94343"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2B5B84"/>
+  </marker>
+  <filter id="card-shadow" x="-3%" y="-4%" width="106%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#19354A" flood-opacity="0.06"/>
+  </filter>
+</defs>
+
+  <rect x="0" y="0" width="1600" height="945" fill="#FFFFFF"/>
+
+  <!-- ZONE 1: Packing -->
+  <rect x="18" y="18" width="464" height="752" rx="14" fill="#EDF5FC" stroke="#1A1A1A" stroke-width="2.4" stroke-dasharray="10,6"/>
+  <text x="42" y="64" font-size="32" font-weight="800" fill="#1A1A1A">(1) Pack evidence</text>
+  <line x1="36" y1="84" x2="464" y2="84" stroke="#1A1A1A" stroke-width="1.6"/>
+
+  <!-- Question -->
+  <rect x="38" y="106" width="424" height="96" rx="10" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.0"/>
+  <g transform="translate(78,154) scale(1.0)">
+      <circle cx="0" cy="-9" r="9.5" fill="#FDE4C8" stroke="#1A1A1A" stroke-width="2.4"/>
+      <path d="M -9.5 -10.5 C -8.5 -20.5 8.5 -20.5 9.5 -10.5 C 5.5 -14 -5 -14 -9.5 -10.5 Z" fill="#1A1A1A"/>
+      <path d="M -16 15 C -14 3 14 3 16 15 Z" fill="#90CAF9" stroke="#1A1A1A" stroke-width="2.4" stroke-linejoin="round"/>
+    </g>
+  <text x="114" y="144" font-size="24" font-weight="800" fill="#1D6FA5">Question q:</text>
+  <text x="114" y="180" font-size="24" font-weight="500" fill="#1A1A1A">Northbound vs. Summer Tide?</text>
+
+  <!-- Prefix -->
+  <text x="42" y="246" font-size="26" font-weight="800" fill="#1D6FA5">Prefix Sₜ (ordered):</text>
+  <rect x="38" y="262" width="424" height="68" rx="10" fill="#FFFFFF" stroke="#1D6FA5" stroke-width="2.4"/>
+  <g transform="translate(54,279)">
+      <path d="M 0 0 L 17 0 L 26 9 L 26 32 L 0 32 Z" fill="#BBDEFB" stroke="#1A1A1A" stroke-width="2.1" stroke-linejoin="round"/>
+      <path d="M 17 0 L 17 9 L 26 9" fill="#E2E8F0" stroke="#1A1A1A" stroke-width="1.8" stroke-linejoin="round"/>
+      <line x1="5" y1="15" x2="21" y2="15" stroke="#1A1A1A" stroke-width="1.8"/>
+      <line x1="5" y1="22" x2="19" y2="22" stroke="#1A1A1A" stroke-width="1.8"/>
+      <line x1="5" y1="28" x2="16" y2="28" stroke="#1A1A1A" stroke-width="1.8"/>
+    </g>
+  <text x="94" y="306" font-size="26" font-weight="700" fill="#1A1A1A">[1] d₁  Northbound</text>
+
+  <!-- Remaining pool -->
+  <text x="42" y="376" font-size="26" font-weight="800" fill="#1A1A1A">Remaining pool Rₜ:</text>
+  <rect x="38" y="392" width="424" height="58" rx="8" fill="#FFFFFF" stroke="#C2591A" stroke-width="2.2"/>
+  <text x="58" y="431" font-size="25" font-weight="700" fill="#1A1A1A"><tspan fill="#B45309">d₂</tspan>  Summer Tide (dir. Cole)</text>
+
+  <rect x="38" y="462" width="424" height="58" rx="8" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.2"/>
+  <text x="58" y="501" font-size="25" font-weight="700" fill="#1A1A1A"><tspan fill="#1B5E20">d₃</tspan>  Elena Park (born 1982)</text>
+
+  <rect x="38" y="532" width="424" height="58" rx="8" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.2"/>
+  <text x="58" y="571" font-size="25" font-weight="700" fill="#1A1A1A"><tspan fill="#1B5E20">d₄</tspan>  Daniel Cole (born 1975)</text>
+
+  <!-- Token budget bar -->
+  <text x="42" y="636" font-size="25" font-weight="800" fill="#1D6FA5">Protected packing (L ≤ 1024)</text>
+  <rect x="38" y="652" width="84" height="52" rx="6" fill="#BBDEFB" stroke="#1A1A1A" stroke-width="2.0"/>
+  <text x="80" y="687" text-anchor="middle" font-size="24" font-weight="800" fill="#1A1A1A">q</text>
+
+  <rect x="128" y="652" width="132" height="52" rx="6" fill="#ECEFF1" stroke="#1A1A1A" stroke-width="2.0"/>
+  <text x="194" y="687" text-anchor="middle" font-size="24" font-weight="700" fill="#1A1A1A">Sₜ</text>
+
+  <rect x="266" y="652" width="196" height="52" rx="6" fill="#C8E6C9" stroke="#1A1A1A" stroke-width="2.2"/>
+  <text x="364" y="687" text-anchor="middle" font-size="24" font-weight="800" fill="#1B5E20">cand. d</text>
+  <text x="42" y="742" font-size="24" font-weight="500" fill="#334155">Prefix trimmed before cand. d</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="484" y1="394" x2="518" y2="394" stroke="#1A1A1A" stroke-width="3.2" marker-end="url(#arr-ink)"/>
+
+  <!-- ZONE 2: Shared Dual-Head Encoder -->
+  <rect x="524" y="18" width="546" height="752" rx="14" fill="#FFF8E7" stroke="#1A1A1A" stroke-width="2.4" stroke-dasharray="10,6"/>
+  <text x="548" y="64" font-size="32" font-weight="800" fill="#1A1A1A">(2) Shared dual-head encoder</text>
+  <line x1="542" y1="84" x2="1052" y2="84" stroke="#1A1A1A" stroke-width="1.6"/>
+
+  <!-- Single trainable encoder -->
+  <rect x="548" y="108" width="498" height="126" rx="12" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/>
+  <g transform="translate(596,171) scale(1.25)">
+      <path d="M 0 -17 C 6 -9 12.5 -1 12.5 8 C 12.5 14.5 6.8 18.5 0 18.5 C -6.8 18.5 -12.5 14.5 -12.5 8 C -12.5 2 -9.2 -2 -7.5 -4 C -7.5 0.5 -4.8 2.5 -4 2.5 C -5.2 -5.5 -2.8 -12 0 -17 Z"
+            fill="none" stroke="#B45309" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 0 -2 C 2.8 2.2 5.2 5.6 5.2 9.2 C 5.2 12.8 2.8 14.8 0 14.8 C -2.8 14.8 -5.2 12.8 -5.2 9.2 C -5.2 5.6 -2.8 2.2 0 -2 Z"
+            fill="none" stroke="#B45309" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  <text x="634" y="158" font-size="28" font-weight="800" fill="#1A1A1A">149M ModernBERT</text>
+  <text x="634" y="196" font-size="24" font-weight="500" fill="#334155">GTE-init · fine-tuned · mean pool</text>
+
+  <!-- Branch arrows -->
+  <line x1="712" y1="234" x2="670" y2="278" stroke="#1A1A1A" stroke-width="2.8" marker-end="url(#arr-ink)"/>
+  <line x1="882" y1="234" x2="924" y2="278" stroke="#1A1A1A" stroke-width="2.8" marker-end="url(#arr-ink)"/>
+
+  <rect x="550" y="284" width="234" height="58" rx="8" fill="#C8E6C9" stroke="#1A1A1A" stroke-width="2.2"/>
+  <text x="667" y="323" text-anchor="middle" font-size="27" font-weight="800" fill="#1B5E20">Gain gₜ(d)</text>
+
+  <rect x="810" y="284" width="234" height="58" rx="8" fill="#FFE0B2" stroke="#1A1A1A" stroke-width="2.2"/>
+  <text x="927" y="323" text-anchor="middle" font-size="27" font-weight="800" fill="#9A3412">Suff. aₜ(d)</text>
+
+  <!-- Score bars -->
+  <rect x="548" y="366" width="498" height="202" rx="10" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.0"/>
+  <text x="568" y="403" font-size="24" font-weight="800" fill="#334155">Scores after [d₁] Northbound:</text>
+
+  <rect x="560" y="420" width="474" height="44" rx="6" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.8"/>
+  <text x="576" y="452" font-size="26" font-weight="800" fill="#1A1A1A">d₂</text>
+  <rect x="622" y="430" width="166" height="24" rx="4" fill="#2E7D32" stroke="#1A1A1A" stroke-width="1.4"/>
+  <rect x="854" y="430" width="162" height="24" rx="4" fill="#E65100" stroke="#1A1A1A" stroke-width="1.4"/>
+
+  <text x="576" y="499" font-size="26" font-weight="800" fill="#1A1A1A">d₃</text>
+  <rect x="622" y="477" width="124" height="24" rx="4" fill="#81C784" stroke="#1A1A1A" stroke-width="1.2"/>
+  <rect x="854" y="477" width="52" height="24" rx="4" fill="#FFCC80" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <text x="576" y="546" font-size="26" font-weight="800" fill="#1A1A1A">d₄</text>
+  <rect x="622" y="524" width="98" height="24" rx="4" fill="#A5D6A7" stroke="#1A1A1A" stroke-width="1.2"/>
+  <rect x="854" y="524" width="44" height="24" rx="4" fill="#FFE0B2" stroke="#1A1A1A" stroke-width="1.2"/>
+
+  <!-- Bold red conflict callout -->
+  <rect x="548" y="592" width="498" height="154" rx="10" fill="#FDF0EE" stroke="#C62828" stroke-width="2.6"/>
+  <text x="574" y="634" font-size="27" font-weight="800" fill="#C62828">Conflict after picking d₂!</text>
+  <text x="574" y="678" font-size="26" font-weight="700" fill="#1A1A1A">Suff.: <tspan fill="#9A3412">A₂ ≥ τₛ</tspan>  (wants stop)</text>
+  <text x="574" y="720" font-size="26" font-weight="700" fill="#1A1A1A">Peek d₃: <tspan fill="#1B5E20">G₂ ≥ γ</tspan>  → override!</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="1072" y1="394" x2="1106" y2="394" stroke="#1A1A1A" stroke-width="3.2" marker-end="url(#arr-ink)"/>
+
+  <!-- ZONE 3: Controller & Reader -->
+  <rect x="1112" y="18" width="470" height="752" rx="14" fill="#EDF8F1" stroke="#1A1A1A" stroke-width="2.4" stroke-dasharray="10,6"/>
+  <text x="1136" y="64" font-size="32" font-weight="800" fill="#1A1A1A">(3) Stop &amp; reader</text>
+  <line x1="1130" y1="84" x2="1564" y2="84" stroke="#1A1A1A" stroke-width="1.6"/>
+
+  <!-- Append -->
+  <rect x="1166" y="108" width="362" height="62" rx="10" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.4"/>
+  <text x="1347" y="149" text-anchor="middle" font-size="26" font-weight="800" fill="#1A1A1A">Pick dₜ = argmax gₜ₋₁(d)</text>
+
+  <line x1="1347" y1="170" x2="1347" y2="206" stroke="#1A1A1A" stroke-width="2.8" marker-end="url(#arr-ink)"/>
+
+  <!-- Diamond 1 -->
+  <polygon points="1347,210 1484,270 1347,330 1210,270" fill="#FFFFFF" stroke="#9A3412" stroke-width="2.6"/>
+  <text x="1347" y="279" text-anchor="middle" font-size="27" font-weight="800" fill="#9A3412">Aₜ ≥ τₛ ?</text>
+
+  <!-- No loop -->
+  <line x1="1210" y1="270" x2="1138" y2="270" stroke="#1D6FA5" stroke-width="2.8"/>
+  <line x1="1138" y1="270" x2="1138" y2="139" stroke="#1D6FA5" stroke-width="2.8"/>
+  <line x1="1138" y1="139" x2="1162" y2="139" stroke="#1D6FA5" stroke-width="2.8" marker-end="url(#arr-blue)"/>
+  <text x="1152" y="256" font-size="24" font-weight="800" fill="#1D6FA5">No</text>
+
+  <!-- Yes -> Diamond 2 -->
+  <line x1="1347" y1="330" x2="1347" y2="374" stroke="#1A1A1A" stroke-width="2.8" marker-end="url(#arr-ink)"/>
+  <text x="1364" y="360" font-size="24" font-weight="700" fill="#1A1A1A">Yes (t &lt; K)</text>
+
+  <polygon points="1347,378 1484,438 1347,498 1210,438" fill="#FFFFFF" stroke="#1B5E20" stroke-width="2.6"/>
+  <text x="1347" y="447" text-anchor="middle" font-size="27" font-weight="800" fill="#1B5E20">Gₜ ≥ γ ?</text>
+
+  <!-- Yes override + cache -->
+  <line x1="1484" y1="438" x2="1556" y2="438" stroke="#2E7D32" stroke-width="2.8"/>
+  <line x1="1556" y1="438" x2="1556" y2="139" stroke="#2E7D32" stroke-width="2.8"/>
+  <line x1="1556" y1="139" x2="1532" y2="139" stroke="#2E7D32" stroke-width="2.8" marker-end="url(#arr-teal)"/>
+  <text x="1508" y="424" text-anchor="middle" font-size="24" font-weight="800" fill="#1B5E20">Yes</text>
+  <rect x="1488" y="294" width="84" height="62" rx="6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.0"/>
+  <text x="1530" y="320" text-anchor="middle" font-size="20" font-weight="800" fill="#1B5E20">reuse</text>
+  <text x="1530" y="344" text-anchor="middle" font-size="20" font-weight="800" fill="#1B5E20">cache</text>
+
+  <!-- No -> Reader -->
+  <line x1="1347" y1="498" x2="1347" y2="546" stroke="#1A1A1A" stroke-width="2.8" marker-end="url(#arr-ink)"/>
+  <text x="1364" y="532" font-size="24" font-weight="700" fill="#1A1A1A">No / t = K</text>
+
+  <rect x="1144" y="552" width="406" height="98" rx="12" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/>
+  <g transform="translate(1190,601)"><line x1="-16" y1="0" x2="16" y2="0" transform="rotate(0)" stroke="#1D6FA5" stroke-width="2.8" stroke-linecap="round"/><line x1="-16" y1="0" x2="16" y2="0" transform="rotate(60)" stroke="#1D6FA5" stroke-width="2.8" stroke-linecap="round"/><line x1="-16" y1="0" x2="16" y2="0" transform="rotate(120)" stroke="#1D6FA5" stroke-width="2.8" stroke-linecap="round"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(0)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(60)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(120)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(240)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(300)"/></g>
+  <text x="1224" y="592" font-size="27" font-weight="800" fill="#1A1A1A">STOP → Frozen reader</text>
+  <text x="1224" y="629" font-size="24" font-weight="500" fill="#334155">Qwen2.5-7B / Llama-3.1-8B</text>
+
+  <!-- Budget exhausted -->
+  <rect x="1144" y="672" width="406" height="76" rx="10" fill="#FFF8E7" stroke="#C2591A" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <text x="1347" y="706" text-anchor="middle" font-size="25" font-weight="800" fill="#9A3412">Budget exhausted (t = K)</text>
+  <text x="1347" y="736" text-anchor="middle" font-size="24" font-weight="500" fill="#1A1A1A">no stop → optional recovery</text>
+
+  <!-- Down arrow to recovery strip -->
+  <line x1="1347" y1="770" x2="1347" y2="808" stroke="#C62828" stroke-width="3.2" marker-end="url(#arr-red)"/>
+
+  <!-- BOTTOM: Optional BM25 Recovery -->
+  <rect x="18" y="814" width="1564" height="112" rx="14" fill="#FFF8E7" stroke="#1A1A1A" stroke-width="2.4" stroke-dasharray="10,6"/>
+  <g transform="translate(68,870) scale(1.3)">
+      <circle cx="-3" cy="-3" r="10.5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3.0"/>
+      <line x1="5" y1="5" x2="14" y2="14" stroke="#1A1A1A" stroke-width="4.0" stroke-linecap="round"/>
+    </g>
+  <text x="110" y="858" font-size="27" font-weight="800" fill="#9A3412">Optional one-shot BM25 recovery (only if budget exhausted without stop)</text>
+  <text x="110" y="900" font-size="26" font-weight="600" fill="#1A1A1A">Query: q + top-2 titles   →   BM25 (≤ 5 new docs, exclude_docs)   →   rerun Select once</text>
+</svg>

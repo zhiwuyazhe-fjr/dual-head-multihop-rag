@@ -344,7 +344,7 @@ def fig2_pareto_pruning():
     ax1.set_xlim(130, 760)
     ax1.set_ylim(59, 97.5)
     style_ax(ax1, grid_axis="both")
-    ax1.set_title("(a) 149M vs. 7B self-check Pareto", pad=36)
+    ax1.set_title("(a) Accuracy and online latency", pad=36)
 
     leg1 = [
         Line2D([0], [0], color=NAVY, lw=1.5, marker="o", ms=4.5, label="Hotpot"),
@@ -390,7 +390,7 @@ def fig2_pareto_pruning():
     ax2.set_xlim(14, 80)
     ax2.set_ylim(70.5, 96.5)
     style_ax(ax2, grid_axis="both")
-    ax2.set_title("(b) Coarse-to-fine pruning", pad=36)
+    ax2.set_title("(b) Candidate pruning", pad=36)
 
     leg2 = [
         Line2D([0], [0], color=NAVY, lw=1.5, label="Hotpot"),

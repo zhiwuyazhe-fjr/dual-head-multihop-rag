@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 950" width="1600" height="950">
+
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .ink { fill: #19354A; }
+    .wtxt { fill: #FFFFFF; }
+    .serif { font-family: 'Georgia', 'Times New Roman', serif; }
+    .mono { font-family: 'Consolas', 'DejaVu Sans Mono', monospace; }
+    .title { font-size: 27px; font-weight: 700; }
+    .sec { font-size: 24px; font-weight: 700; }
+    .body { font-size: 20px; font-weight: 500; }
+    .sub { font-size: 18px; font-weight: 500; fill: #4B6175; }
+    .small { font-size: 16.5px; font-weight: 500; fill: #4B6175; }
+    .badge { font-size: 18px; font-weight: 700; }
+    .tag { font-size: 16px; font-weight: 700; }
+  </style>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#19354A"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#147D73"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#C2612B"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B94343"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2B5B84"/>
+  </marker>
+  <filter id="card-shadow" x="-3%" y="-4%" width="106%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#19354A" flood-opacity="0.06"/>
+  </filter>
+</defs>
+
+  <rect x="0" y="0" width="1600" height="950" fill="#FFFFFF"/>
+
+  <!-- TOP ZONE (a): Five structural supervision regimes (dashed pastel blue) -->
+  <rect x="18" y="18" width="1564" height="558" rx="14" fill="#F4F8FC" stroke="#1A1A1A" stroke-width="2.4" stroke-dasharray="10,6"/>
+  <text x="44" y="70" font-size="31" font-weight="800" fill="#1A1A1A">(a) Five structural supervision regimes</text>
+  <rect x="1152" y="34" width="402" height="48" rx="10" fill="#FFFFFF" stroke="#1D6FA5" stroke-width="2.2"/>
+  <text x="1353" y="67" text-anchor="middle" font-size="26.5" font-weight="700" fill="#1D6FA5">2H + 6 examples / question</text>
+
+  <!-- Inner table card -->
+  <rect x="38" y="98" width="1524" height="404" rx="10" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.0"/>
+  <!-- Header row -->
+  <path d="M 38 108 Q 38 98 48 98 L 1552 98 Q 1562 98 1562 108 L 1562 158 L 38 158 Z" fill="#EDF5FC"/>
+  <line x1="38" y1="158" x2="1562" y2="158" stroke="#1A1A1A" stroke-width="2.0"/>
+  <text x="58" y="138" font-size="27" font-weight="800" fill="#1A1A1A">Regime (count)</text>
+  <text x="475" y="138" font-size="27" font-weight="800" fill="#1A1A1A">Prefix S<tspan dy="5" font-size="19">t</tspan><tspan dy="-5"> + candidate d</tspan></text>
+  <text x="1075" y="138" font-size="27" font-weight="800" fill="#1A1A1A">(g, a) target</text>
+
+  <!-- Row 1: Progressive chain (2H) -->
+  <rect x="40" y="160" width="1520" height="68" fill="#FFFFFF"/>
+  <line x1="38" y1="228" x2="1562" y2="228" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="203" font-size="27" font-weight="700" fill="#1A1A1A">1. Progressive chain (2H)</text>
+  <text x="475" y="203" font-size="27" font-weight="500" fill="#1A1A1A">(G<tspan dy="5" font-size="19">1:k</tspan><tspan dy="-5">, g</tspan><tspan dy="5" font-size="19">k+1</tspan><tspan dy="-5">)  |  (G</tspan><tspan dy="5" font-size="19">1:k</tspan><tspan dy="-5">, h)</tspan></text>
+  <text x="1075" y="203" font-size="27" font-weight="800" fill="#1B5E20">(1, 1[k = H−1])  |  (0, 0)</text>
+
+  <!-- Row 2: Equal-length swap (1) -->
+  <rect x="40" y="229" width="1520" height="68" fill="#F8FAFC"/>
+  <line x1="38" y1="297" x2="1562" y2="297" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="272" font-size="27" font-weight="700" fill="#1A1A1A">2. Equal-length swap (1)</text>
+  <text x="475" y="272" font-size="27" font-weight="500" fill="#1A1A1A">(G<tspan dy="5" font-size="19">1:H−1</tspan><tspan dy="-5"> w/ m</tspan><tspan dy="5" font-size="19">1</tspan><tspan dy="-5">@j, g</tspan><tspan dy="5" font-size="19">H</tspan><tspan dy="-5">)</tspan></text>
+  <text x="1075" y="272" font-size="27" font-weight="800" fill="#B45309">(1, 0)  [blocks slot cue]</text>
+
+  <!-- Row 3: Duplicate suppression (1) -->
+  <rect x="40" y="298" width="1520" height="68" fill="#FFFFFF"/>
+  <line x1="38" y1="366" x2="1562" y2="366" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="341" font-size="27" font-weight="700" fill="#1A1A1A">3. Duplicate suppression (1)</text>
+  <text x="475" y="341" font-size="27" font-weight="500" fill="#1A1A1A">([g<tspan dy="5" font-size="19">1</tspan><tspan dy="-5">], g</tspan><tspan dy="5" font-size="19">1</tspan><tspan dy="-5">)  [already selected]</tspan></text>
+  <text x="1075" y="341" font-size="27" font-weight="800" fill="#C62828">(0, 0)  [no re-select]</text>
+
+  <!-- Row 4: Noisy complete, len H+1 (2) -->
+  <rect x="40" y="367" width="1520" height="68" fill="#F8FAFC"/>
+  <line x1="38" y1="435" x2="1562" y2="435" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="58" y="410" font-size="27" font-weight="700" fill="#1A1A1A">4. Noisy complete, H+1 (2)</text>
+  <text x="475" y="410" font-size="27" font-weight="500" fill="#1A1A1A">(G<tspan dy="5" font-size="19">1:H−1</tspan><tspan dy="-5"> + m</tspan><tspan dy="5" font-size="19">1</tspan><tspan dy="-5">, g</tspan><tspan dy="5" font-size="19">H</tspan><tspan dy="-5">)  |  (G, h</tspan><tspan dy="5" font-size="19">1</tspan><tspan dy="-5">)</tspan></text>
+  <text x="1075" y="410" font-size="27" font-weight="800" fill="#1B5E20">(1, 1)  |  (0, 1)</text>
+
+  <!-- Row 5: Noisy incomp., len H+1 (2) -->
+  <rect x="40" y="436" width="1520" height="64" rx="0" fill="#FFFFFF"/>
+  <text x="58" y="479" font-size="27" font-weight="700" fill="#1A1A1A">5. Noisy incomp., H+1 (2)</text>
+  <text x="475" y="479" font-size="27" font-weight="500" fill="#1A1A1A">(p<tspan dy="5" font-size="19">neg</tspan><tspan dy="-5"> + m</tspan><tspan dy="5" font-size="19">2</tspan><tspan dy="-5">, g</tspan><tspan dy="5" font-size="19">H</tspan><tspan dy="-5">)  |  (p</tspan><tspan dy="5" font-size="19">neg</tspan><tspan dy="-5"> + h</tspan><tspan dy="5" font-size="19">2</tspan><tspan dy="-5">, d</tspan><tspan dy="-6" font-size="19">−</tspan><tspan dy="6">)</tspan></text>
+  <text x="1075" y="479" font-size="27" font-weight="800" fill="#475569">(1, 0)  |  (0, 0)</text>
+
+  <!-- Re-stroke rounded inner table outer border cleanly above alternating fills -->
+  <rect x="38" y="98" width="1524" height="404" rx="10" fill="none" stroke="#1A1A1A" stroke-width="2.0"/>
+
+  <!-- Footer note -->
+  <text x="800" y="549" text-anchor="middle" font-size="26.5" font-style="italic" fill="#475569">
+    No answers, support flags, or decompositions exposed;  p<tspan dy="5" font-size="19">neg</tspan><tspan dy="-5"> = len H−1 swap prefix.</tspan>
+  </text>
+
+  <!-- BOTTOM SECTION (b): 2x2 mechanistic training treatments -->
+  <text x="24" y="630" font-size="31" font-weight="800" fill="#1A1A1A">(b) 2×2 mechanistic training treatments  (matched 2,630 optimizer steps)</text>
+
+  <!-- Left card: Treatment 1: errpref -->
+  <rect x="18" y="656" width="770" height="272" rx="14" fill="#FFF8E7" stroke="#1A1A1A" stroke-width="2.4"/>
+  <text x="44" y="708" font-size="29" font-weight="800" fill="#B45309">Treatment 1: errpref</text>
+  <line x1="40" y1="728" x2="766" y2="728" stroke="#1A1A1A" stroke-width="1.6" stroke-dasharray="6,5"/>
+  <rect x="42" y="748" width="722" height="60" rx="10" fill="#FFFFFF" stroke="#C2591A" stroke-width="2.2"/>
+  <text x="403" y="788" text-anchor="middle" font-size="27" font-weight="700" fill="#1A1A1A">Synthetic slots  →  OOF greedy error prefixes</text>
+  <text x="44" y="852" font-size="26.5" font-weight="500" fill="#1A1A1A">•  Keeps 21,040 examples &amp; 6,000 suff. positives</text>
+  <text x="44" y="897" font-size="26.5" font-weight="800" fill="#C62828">•  Shifts gain positives: 10,520 → 8,670–8,684</text>
+
+  <!-- Right card: Treatment 2: perm -->
+  <rect x="812" y="656" width="770" height="272" rx="14" fill="#EDF8F1" stroke="#1A1A1A" stroke-width="2.4"/>
+  <text x="838" y="708" font-size="29" font-weight="800" fill="#1B5E20">Treatment 2: perm</text>
+  <line x1="834" y1="728" x2="1560" y2="728" stroke="#1A1A1A" stroke-width="1.6" stroke-dasharray="6,5"/>
+  <rect x="836" y="748" width="722" height="60" rx="10" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.2"/>
+  <text x="1197" y="788" text-anchor="middle" font-size="27" font-weight="700" fill="#1A1A1A">For |S<tspan dy="5" font-size="19">t</tspan><tspan dy="-5">| ≥ 2:   [s</tspan><tspan dy="5" font-size="19">1</tspan><tspan dy="-5">, …, s</tspan><tspan dy="5" font-size="19">t</tspan><tspan dy="-5">]  ↔  π([s</tspan><tspan dy="5" font-size="19">1</tspan><tspan dy="-5">, …, s</tspan><tspan dy="5" font-size="19">t</tspan><tspan dy="-5">])</tspan></text>
+  <text x="838" y="852" font-size="26.5" font-weight="500" fill="#1A1A1A">•  Blended suff. BCE + λ<tspan dy="5" font-size="19">perm</tspan><tspan dy="-5"> MSE(a, a</tspan><tspan dy="5" font-size="19">π</tspan><tspan dy="-5">)</tspan></text>
+  <text x="838" y="897" font-size="26.5" font-weight="800" fill="#1B5E20">•  Consistency MSE on suff. head ONLY (orig. gain)</text>
+</svg>

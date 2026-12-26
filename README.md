@@ -41,7 +41,7 @@
   - vs. official zero-shot **`Alibaba-NLP/gte-reranker-modernbert-base`** (`frozen_gte`, single eval, fixed `k=2`): **+20.8 pp** on disjoint OOD `2Wiki-Confirm` (`cond_dual joint_conflict_stop`: `.7277 → .9355`) and **+19.8 pp** on `MuSiQue-Ans` (`cond_dual_errpref joint_conflict_stop`: `.5825 → .7803`).
   - vs. matched-budget fine-tuned independent reranking (`ft_indep`, fixed `k=2`, 2,630 steps / 21,040 examples): `cond_dual suff_stop` wins on all four benchmarks (**+2.27** HotpotQA, **+8.56** MuSiQue-Ans, **+17.06** 2Wiki OOD, **+16.40** `2Wiki-Confirm`; paired cluster bootstrap `p ≤ 0.003`). With `joint_conflict_stop`, `cond_dual` gains **+2.15 pp** on HotpotQA and **+21.00 pp** on `2Wiki-Confirm`.
 - **149M beats prompted 7B stopping verification on the accuracy–latency frontier.** Both methods share the same `cond_dual_s42` gain-based selector and differ in stopping verification (`n=150` seed-42 subsets). Against prompted `Qwen2.5-7B-Instruct` (~7.61B, **~51×** more parameters), 149M `cond_dual` (`τ=0.65`) improves Para-F1 by **+9.9 to +13.4 pp** over 7B at `τ=0.50` (**+9.2 to +13.3 pp** vs. best swept 7B threshold), saves **968–1,981** extra input tokens/q, and runs **1.58×–2.54× faster** in separate online `batch_size=1` P50 latency profiling (`n=100`, 7B fixed at `τ=0.50`). *(Honest trade-off: 7B self-checking achieves higher rejection on unanswerable MuSiQue items, **96.0%** vs. **68.0%**.)*
-- **Stronger rankings still stop early on 4-hop chains—conflict gating unlocks them.** Combining out-of-fold error-prefix mining (`errpref`) and sufficiency-head prefix-permutation consistency (`perm`) pushes `2Wiki-Confirm` 4-hop full-chain recall (FCR) to **88.67%** (`k=4`) and **96.44%** (`k=5`), cuts real-prefix flips on each model's own terminated length-≥3 prefixes from **4.98% → 2.83%** on `2Wiki-Confirm`, and lowers 4-hop unrecoverable ranking failure to **2.4%–3.6%**. Yet `suff_stop` alone halts prematurely at **0.00%** 4-hop FCR. Overriding premature stops when next-step peek gain stays high (`joint_conflict_stop`) raises `cond_dual` 4-hop FCR to **68.48% / 66.00%** while retaining **54.1%–65.3%** unanswerable rejection across the four GTE-initialized dual-head variants (base `cond_dual`: **57.1%**; vs. **0.5%–0.8%** for `errpref` + `meta_stopper`).
+- **Stronger rankings still stop early on 4-hop chains—conflict gating unlocks them.** Combining out-of-fold error-prefix mining (`errpref`) and sufficiency-head prefix-permutation consistency (`perm`) pushes `2Wiki-Confirm` 4-hop full-chain recall (FCR) to **88.67%** (`k=4`) and **96.44%** (`k=5`), cuts real-prefix flips on each model's own terminated length-≥3 prefixes from **4.98% → 2.83%** on `2Wiki-Confirm`, and lowers 4-hop unrecoverable ranking failure to **2.4%–3.6%**. Yet `errpref+perm` halts prematurely at **0.00%** 4-hop FCR under `suff_stop` (**25.76% / 24.00%** on 2Wiki / `2Wiki-Confirm` with `joint_conflict_stop`). On base `cond_dual` (**0.30% / 0.22%** 4-hop FCR under `suff_stop`), overriding premature stops with `joint_conflict_stop` raises 4-hop FCR to **68.48% / 66.00%** while retaining **54.1%–65.3%** unanswerable rejection across the four GTE-initialized dual-head variants (base `cond_dual`: **57.1%**; vs. **0.5%–0.8%** for `errpref` + `meta_stopper`).
 - **Real downstream gains across distinct LLM reader families.** Feeding selected passages to frozen **`Qwen2.5-7B-Instruct`** and **`Meta-Llama-3.1-8B-Instruct`** (`n=500`/split, seed 42) raises EM by **+4.2 to +17.2 pp** over `ft_indep k=2` (`cond_dual joint_conflict_stop`). On HotpotQA with Llama-3.1-8B, `cond_dual_errpref_perm suff_stop` reaches **62.4% EM** vs. **62.6%** gold-evidence reference (**−0.2 pp**).
 - **Coarse-to-fine pruning & leakage-audited BM25 recovery.** Using `ft_indep_s42` to prune candidate pools to Top-8 before conflict-gated dual-head selection reduces MuSiQue candidate-level encoder calls by **38.7%** (`74.7 → 45.8`) with **+0.10 pp** same-seed F1 (`76.6%` vs. `76.5%`). Audited one-shot BM25 recovery logs zero leakage hits across all 6 config pairs under shared `exclude_docs` filtering.
 
@@ -104,13 +104,13 @@ Exact Match (EM, %, `n=500` per split, **seed 42**) with two distinct frozen LLM
 
 ## Loading Checkpoints (Hugging Face)
 
-All 5 `seed 42` checkpoints from `exp-v3` are published at **[huggingface.co/zhiwuyazhe-fjr/dual-head-multihop-rag](https://huggingface.co/zhiwuyazhe-fjr/dual-head-multihop-rag)** (root = `cond_dual_s42`; additional variants under `variants/`):
+Five selected `seed 42` checkpoints (from the 7 trained families in `exp-v3`) are published at **[huggingface.co/zhiwuyazhe-fjr/dual-head-multihop-rag](https://huggingface.co/zhiwuyazhe-fjr/dual-head-multihop-rag)** (root = `cond_dual_s42`; additional variants under `variants/`):
 
 | Repo Path | Checkpoint | Recommended Use Case | Locked `suff_stop` `τ` | Locked `JC` `(τ_suff, γ_gain)` |
 | --- | --- | --- | ---: | :---: |
 | `/` (root) | `cond_dual_s42` | Default dual-head selector (strongest 4-hop FCR w/ conflict gate) | `0.65` | `(0.10, 0.80)` |
 | `variants/cond_dual_errpref_perm_s42` | `cond_dual_errpref_perm_s42` | `+errpref+perm` (lowest `2Wiki-Confirm` flip rate & MQ ECE; tied lowest 2Wiki 4h rank error) | `0.45` | `(0.15, 0.80)` |
-| `variants/cond_dual_errpref_s42` | `cond_dual_errpref_s42` | `+errpref` (peak HP/MQ F1 w/ JC & 70.3% unans. rejection) | `0.15` | `(0.15, 0.80)` |
+| `variants/cond_dual_errpref_s42` | `cond_dual_errpref_s42` | `+errpref` (peak HP/MQ F1 w/ JC; 70.3% unans. rej. w/ `suff_stop`, 65.3% w/ JC) | `0.15` | `(0.15, 0.80)` |
 | `variants/cond_dual_perm_s42` | `cond_dual_perm_s42` | `+perm` (lowest HotpotQA & 2Wiki ECE) | `0.60` | `(0.10, 0.80)` |
 | `variants/ft_indep_s42` | `ft_indep_s42` | Independent coarse-pass ranker for Top-8 candidate pruning | — | — |
 
@@ -170,9 +170,11 @@ pip install -r requirements.txt
 # 2. Run all 33 CPU-only unit tests (observed <1 s, no datasets or GPU required)
 python -m unittest discover -s tests -v
 
-# 3. Reproduce all 8 publication figures (350 DPI, 6.30-in print width) from sanitized summaries
-python scripts/make_figures_front.py
+# 3. Reproduce all 5 quantitative data figures (350 DPI, 6.30-in) from results/exp-v3/*.json
 python scripts/make_figures_v3.py
+
+# (Optional) Re-render the 3 flat-vector schematic figures (pre-bundled as .svg + .png in assets/figures/; requires Playwright + Chrome/Edge)
+python scripts/make_figures_front.py
 ```
 
 **Full GPU reproduction (`exp-v3`):** Observed at **~4.9 hours** wall-clock on a single **NVIDIA RTX 4090 (24 GB VRAM)** covering 21 fine-tuned checkpoints (7 families × 3 seeds), coarse-to-fine pruning, Qwen2.5-7B self-checking, online `batch_size=1` latency profiling, cross-family reader evaluation, 360×6 evidence interventions, and audited BM25 recovery:
@@ -192,13 +194,13 @@ python scripts/run_exp_v3.py all \
 
 ```text
 .
-├── assets/figures/        # Generated 350-DPI teaser, overview & result figures
+├── assets/figures/        # 5 data PNGs + 3 flat-vector schematic SVGs/PNGs (350 DPI)
 ├── configs/exp_v3.toml    # Exact experiment, split, training & evaluation config
 ├── results/exp-v3/        # 17 sanitized aggregate result files + 1 SHA-256 manifest
 ├── scripts/
 │   ├── run_exp_v3.py      # End-to-end training, evaluation, reader & recovery runner
-│   ├── make_figures_front.py
-│   └── make_figures_v3.py
+│   ├── make_figures_front.py  # Generates the 3 schematic SVGs (+ optional PNG render)
+│   └── make_figures_v3.py     # Generates all 5 quantitative data PNGs from JSON
 ├── src/
 │   ├── evidence.py        # Candidate-protected sequence packing
 │   ├── pools.py           # Dataset parsers & anti-shortcut 2H+6 supervision builder
