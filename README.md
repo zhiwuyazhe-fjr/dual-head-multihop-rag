@@ -67,13 +67,23 @@ Exact source and configuration SHA-256 hashes for the reported run are recorded 
 
 ## Loading Fine-Tuned Checkpoints (Hugging Face)
 
-Trained dual-head checkpoints will be published on Hugging Face shortly. Once uploaded, load and score candidate passages directly with the bundled helper API:
+All 5 `seed 42` checkpoints from `exp-v3` are published at **https://huggingface.co/zhiwuyazhe-fjr/dual-head-multihop-rag** (root = `cond_dual_s42`; additional variants under `variants/`):
+
+| Repo Path | Checkpoint | Role | Locked `suff_stop` $\tau$ | Locked `joint_conflict_stop` $(\tau_{\mathrm{suff}}, \gamma_{\mathrm{gain}})$ |
+| --- | --- | --- | ---: | :---: |
+| `/` (root) | `cond_dual_s42` | Default dual-head selector (strongest 4-hop FCR w/ conflict gate) | `0.65` | `(0.10, 0.80)` |
+| `variants/cond_dual_errpref_perm_s42` | `cond_dual_errpref_perm_s42` | `+errpref+perm` (lowest 4-hop rank error & flip rate, best MuSiQue ECE) | `0.45` | `(0.15, 0.80)` |
+| `variants/cond_dual_errpref_s42` | `cond_dual_errpref_s42` | `+errpref` (peak HotpotQA/MuSiQue F1 & 70.3% unans. rejection) | `0.15` | `(0.15, 0.80)` |
+| `variants/cond_dual_perm_s42` | `cond_dual_perm_s42` | `+perm` (best HotpotQA & 2Wiki calibration ECE) | `0.60` | `(0.10, 0.80)` |
+| `variants/ft_indep_s42` | `ft_indep_s42` | Independent coarse-pass ranker for Top-8 candidate pruning | — | — |
+
+Load the default root checkpoint directly with the bundled helper API (which guarantees exact candidate-protected packing):
 
 ```python
 import torch
 from src.modeling import load_selector, pack_input
 
-HF_REPO_ID = "<your-hf-org>/dual-head-multihop-rag"  # coming soon
+HF_REPO_ID = "zhiwuyazhe-fjr/dual-head-multihop-rag"
 
 model, tokenizer = load_selector(
     HF_REPO_ID,
@@ -94,6 +104,16 @@ with torch.no_grad():
     gain_prob, suff_prob = torch.sigmoid(logits).tolist()
 
 print(f"marginal gain={gain_prob:.3f}, sufficiency={suff_prob:.3f}")
+```
+
+To load any variant checkpoint via `transformers`:
+
+```python
+from transformers import AutoModelForSequenceClassification, AutoTokenizer
+
+SUBFOLDER = "variants/cond_dual_errpref_perm_s42"
+tokenizer = AutoTokenizer.from_pretrained("zhiwuyazhe-fjr/dual-head-multihop-rag", subfolder=SUBFOLDER)
+model = AutoModelForSequenceClassification.from_pretrained("zhiwuyazhe-fjr/dual-head-multihop-rag", subfolder=SUBFOLDER)
 ```
 
 ## Repository Structure
