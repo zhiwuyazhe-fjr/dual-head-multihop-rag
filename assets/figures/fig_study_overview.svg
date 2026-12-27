@@ -161,7 +161,7 @@
   <line x1="1210" y1="270" x2="1138" y2="270" stroke="#1D6FA5" stroke-width="2.8"/>
   <line x1="1138" y1="270" x2="1138" y2="139" stroke="#1D6FA5" stroke-width="2.8"/>
   <line x1="1138" y1="139" x2="1162" y2="139" stroke="#1D6FA5" stroke-width="2.8" marker-end="url(#arr-blue)"/>
-  <text x="1152" y="256" font-size="24" font-weight="800" fill="#1D6FA5">No</text>
+  <text x="1146" y="296" font-size="22" font-weight="800" fill="#1D6FA5">No (t&lt;K)</text>
 
   <!-- Yes -> Diamond 2 -->
   <line x1="1347" y1="330" x2="1347" y2="374" stroke="#1A1A1A" stroke-width="2.8" marker-end="url(#arr-ink)"/>
@@ -175,13 +175,13 @@
   <line x1="1556" y1="438" x2="1556" y2="139" stroke="#2E7D32" stroke-width="2.8"/>
   <line x1="1556" y1="139" x2="1532" y2="139" stroke="#2E7D32" stroke-width="2.8" marker-end="url(#arr-teal)"/>
   <text x="1508" y="424" text-anchor="middle" font-size="24" font-weight="800" fill="#1B5E20">Yes</text>
-  <rect x="1488" y="294" width="84" height="62" rx="6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.0"/>
-  <text x="1530" y="320" text-anchor="middle" font-size="20" font-weight="800" fill="#1B5E20">reuse</text>
-  <text x="1530" y="344" text-anchor="middle" font-size="20" font-weight="800" fill="#1B5E20">cache</text>
+  <rect x="1482" y="294" width="90" height="64" rx="6" fill="#FFFFFF" stroke="#2E7D32" stroke-width="2.0"/>
+  <text x="1527" y="321" text-anchor="middle" font-size="22.5" font-weight="800" fill="#1B5E20">reuse</text>
+  <text x="1527" y="347" text-anchor="middle" font-size="22.5" font-weight="800" fill="#1B5E20">cache</text>
 
   <!-- No -> Reader -->
   <line x1="1347" y1="498" x2="1347" y2="546" stroke="#1A1A1A" stroke-width="2.8" marker-end="url(#arr-ink)"/>
-  <text x="1364" y="532" font-size="24" font-weight="700" fill="#1A1A1A">No / t = K</text>
+  <text x="1364" y="532" font-size="23" font-weight="700" fill="#1A1A1A">No (accept)</text>
 
   <rect x="1144" y="552" width="406" height="98" rx="12" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="2.5"/>
   <g transform="translate(1190,601)"><line x1="-16" y1="0" x2="16" y2="0" transform="rotate(0)" stroke="#1D6FA5" stroke-width="2.8" stroke-linecap="round"/><line x1="-16" y1="0" x2="16" y2="0" transform="rotate(60)" stroke="#1D6FA5" stroke-width="2.8" stroke-linecap="round"/><line x1="-16" y1="0" x2="16" y2="0" transform="rotate(120)" stroke="#1D6FA5" stroke-width="2.8" stroke-linecap="round"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(0)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(60)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(120)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(240)"/><path d="M 9.28 -4.16 L 12.8 0 L 9.28 4.16" fill="none" stroke="#1D6FA5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(300)"/></g>
@@ -191,7 +191,7 @@
   <!-- Budget exhausted -->
   <rect x="1144" y="672" width="406" height="76" rx="10" fill="#FFF8E7" stroke="#C2591A" stroke-width="2.2" stroke-dasharray="6,4"/>
   <text x="1347" y="706" text-anchor="middle" font-size="25" font-weight="800" fill="#9A3412">Budget exhausted (t = K)</text>
-  <text x="1347" y="736" text-anchor="middle" font-size="24" font-weight="500" fill="#1A1A1A">no stop → optional recovery</text>
+  <text x="1347" y="736" text-anchor="middle" font-size="23.5" font-weight="500" fill="#1A1A1A">if Aₜ &lt; τₛ → optional recovery</text>
 
   <!-- Down arrow to recovery strip -->
   <line x1="1347" y1="770" x2="1347" y2="808" stroke="#C62828" stroke-width="3.2" marker-end="url(#arr-red)"/>

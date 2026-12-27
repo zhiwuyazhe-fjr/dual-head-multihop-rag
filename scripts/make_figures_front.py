@@ -398,7 +398,7 @@ def build_study_overview_svg() -> str:
   <line x1="1210" y1="270" x2="1138" y2="270" stroke="#1D6FA5" stroke-width="2.8"/>
   <line x1="1138" y1="270" x2="1138" y2="139" stroke="#1D6FA5" stroke-width="2.8"/>
   <line x1="1138" y1="139" x2="1162" y2="139" stroke="#1D6FA5" stroke-width="2.8" marker-end="url(#arr-blue)"/>
-  <text x="1152" y="256" font-size="24" font-weight="800" fill="#1D6FA5">No</text>
+  <text x="1146" y="296" font-size="22" font-weight="800" fill="#1D6FA5">No (t&lt;K)</text>
 
   <!-- Yes -> Diamond 2 -->
   <line x1="1347" y1="330" x2="1347" y2="374" stroke="{DARK}" stroke-width="2.8" marker-end="url(#arr-ink)"/>
@@ -412,13 +412,13 @@ def build_study_overview_svg() -> str:
   <line x1="1556" y1="438" x2="1556" y2="139" stroke="#2E7D32" stroke-width="2.8"/>
   <line x1="1556" y1="139" x2="1532" y2="139" stroke="#2E7D32" stroke-width="2.8" marker-end="url(#arr-teal)"/>
   <text x="1508" y="424" text-anchor="middle" font-size="24" font-weight="800" fill="#1B5E20">Yes</text>
-  <rect x="1488" y="294" width="84" height="62" rx="6" fill="{WHITE}" stroke="#2E7D32" stroke-width="2.0"/>
-  <text x="1530" y="320" text-anchor="middle" font-size="20" font-weight="800" fill="#1B5E20">reuse</text>
-  <text x="1530" y="344" text-anchor="middle" font-size="20" font-weight="800" fill="#1B5E20">cache</text>
+  <rect x="1482" y="294" width="90" height="64" rx="6" fill="{WHITE}" stroke="#2E7D32" stroke-width="2.0"/>
+  <text x="1527" y="321" text-anchor="middle" font-size="22.5" font-weight="800" fill="#1B5E20">reuse</text>
+  <text x="1527" y="347" text-anchor="middle" font-size="22.5" font-weight="800" fill="#1B5E20">cache</text>
 
   <!-- No -> Reader -->
   <line x1="1347" y1="498" x2="1347" y2="546" stroke="{DARK}" stroke-width="2.8" marker-end="url(#arr-ink)"/>
-  <text x="1364" y="532" font-size="24" font-weight="700" fill="{DARK}">No / t = K</text>
+  <text x="1364" y="532" font-size="23" font-weight="700" fill="{DARK}">No (accept)</text>
 
   <rect x="1144" y="552" width="406" height="98" rx="12" fill="{WHITE}" stroke="{DARK}" stroke-width="2.5"/>
   {_h_icon_snow(1190, 601, 16)}
@@ -428,7 +428,7 @@ def build_study_overview_svg() -> str:
   <!-- Budget exhausted -->
   <rect x="1144" y="672" width="406" height="76" rx="10" fill="#FFF8E7" stroke="#C2591A" stroke-width="2.2" stroke-dasharray="6,4"/>
   <text x="1347" y="706" text-anchor="middle" font-size="25" font-weight="800" fill="#9A3412">Budget exhausted (t = K)</text>
-  <text x="1347" y="736" text-anchor="middle" font-size="24" font-weight="500" fill="{DARK}">no stop → optional recovery</text>
+  <text x="1347" y="736" text-anchor="middle" font-size="23.5" font-weight="500" fill="{DARK}">if Aₜ &lt; τₛ → optional recovery</text>
 
   <!-- Down arrow to recovery strip -->
   <line x1="1347" y1="770" x2="1347" y2="808" stroke="{RED_CALL}" stroke-width="3.2" marker-end="url(#arr-red)"/>
